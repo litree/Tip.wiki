@@ -5,3 +5,12 @@ Welcome to the Tip wiki!
 2. pip install --no-index --find-links=dir onemodel 从本地路径中下载
 
 ### python sys.path.append导入包路径
+
+### 配置hdfs hadoop2.7为例
+1. 下载并解压hadoop2.7tar包,进入目录
+2. 配置etc/hadoop/{core-site.xml,hdfs-site.xml,mared-site.xml} 方法见http://jingyan.baidu.com/article/f00622283a76c0fbd3f0c839.html
+3. 在etc/hadoop/slave文件上写上datanode节点的主机号或ip
+4. etc/hadoop/hadoop-env.sh 配上JAVA_HOME
+5. （多节点需要）将hadoop目录分发到从节点上
+5. 主节点bin/hadoop namenode -format格式化
+6. 主节点bin/start-dfs.sh 启动hdfs
