@@ -14,3 +14,5 @@ Welcome to the Tip wiki!
 5. （多节点需要）将hadoop目录分发到从节点上
 5. 主节点bin/hadoop namenode -format格式化
 6. 主节点bin/start-dfs.sh 启动hdfs
+
+### useradd命令详解http://blog.csdn.net/davil_dev/article/details/6942128
