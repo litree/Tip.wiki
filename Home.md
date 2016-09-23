@@ -23,3 +23,4 @@ http://blog.csdn.net/zzu09huixu/article/details/36416007
 ### spark配置文件
 1. conf/slaves
 2. conf/spark-env.sh
+http://database.51cto.com/art/201404/435674.htm
