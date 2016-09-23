@@ -19,3 +19,7 @@ Welcome to the Tip wiki!
 
 ### ssh免密码登录简便方法
 http://blog.csdn.net/zzu09huixu/article/details/36416007
+
+### spark配置文件
+1. conf/slaves
+2. conf/spark-env.sh
