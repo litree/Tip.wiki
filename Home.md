@@ -31,3 +31,6 @@ http://database.51cto.com/art/201404/435674.htm
 3. make && make install
 4. vim redis.conf 修改daemonize yes
 5. redis-server redis.conf启动
+
+### centos7 配置nginx npm包安装
+http://jingyan.baidu.com/article/aa6a2c14dc36640d4d19c47e.html
