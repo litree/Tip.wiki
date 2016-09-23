@@ -24,3 +24,10 @@ http://blog.csdn.net/zzu09huixu/article/details/36416007
 1. conf/slaves
 2. conf/spark-env.sh
 http://database.51cto.com/art/201404/435674.htm
+
+### redis安装
+1. 解压安装包
+2. cd redis-...
+3. make && make install
+4. vim redis.conf 修改daemonize yes
+5. redis-server redis.conf启动
