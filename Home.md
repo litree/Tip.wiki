@@ -16,3 +16,6 @@ Welcome to the Tip wiki!
 6. 主节点bin/start-dfs.sh 启动hdfs
 
 ### useradd命令详解http://blog.csdn.net/davil_dev/article/details/6942128
+
+### ssh免密码登录简便方法
+http://blog.csdn.net/zzu09huixu/article/details/36416007
