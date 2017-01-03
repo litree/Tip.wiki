@@ -46,3 +46,8 @@ privileges - 用户的操作权限,如SELECT , INSERT , UPDATE 等.如果要授�
 ```GRANT privileges ON databasename.tablename TO 'username'@'host' WITH GRANT OPTION;
 flush privileges;```
 http://www.111cn.net/database/mysql/46288.htm
+
+
+3. mysql 自动选择插入还是更新    
+```insert into report1 values('124','zhongguo','1.0','relayTime',34,1,15) ON DUPLICATE KEY UPDATE indicator='testTime',indicatorMaxValue=100,indicatorMinValue=0,indicatorAvgValue=50;```
+http://blog.chinaunix.net/uid-9950859-id-99088.html
