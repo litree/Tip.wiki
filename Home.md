@@ -38,16 +38,39 @@ http://jingyan.baidu.com/article/aa6a2c14dc36640d4d19c47e.html
 
 ### mysql创建用户，配置权限等
 1. 创建用户
-```create user ly identified by '123456';
+```create user ly identified by '123456';    
 2. 授予权限
 ```GRANT privileges ON databasename.tablename TO 'username'@'host'```   
 privileges - 用户的操作权限,如SELECT , INSERT , UPDATE 等.如果要授予所的权限则使用 ALL   
 用以上命令授权的用户不能给其它用户授权,如果想让该用户可以授权,用以下命令:
 ```GRANT privileges ON databasename.tablename TO 'username'@'host' WITH GRANT OPTION;
 flush privileges;```
-http://www.111cn.net/database/mysql/46288.htm
-
-
+http://www.111cn.net/database/mysql/46288.htm    
 3. mysql 自动选择插入还是更新    
 ```insert into report1 values('124','zhongguo','1.0','relayTime',34,1,15) ON DUPLICATE KEY UPDATE indicator='testTime',indicatorMaxValue=100,indicatorMinValue=0,indicatorAvgValue=50;```
 http://blog.chinaunix.net/uid-9950859-id-99088.html
+
+### 命令行ctrl＋快捷键    
+Ctrl+c 结束正在运行的程序
+
+Ctrl+d 结束输入或退出shell
+
+Ctrl+s 暂停屏幕输出【锁住终端】
+
+Ctrl+q 恢复屏幕输出【解锁终端】
+
+Ctrl+l 清屏，【是字母L的小写】等同于Clear
+
+Ctrl+a 切换到命令行开始
+
+Ctrl+e 切换到命令行末尾
+
+Ctrl+u 清除剪切光标之前的内容
+
+Ctrl+k 清除剪切光标及光标之后的内容
+Ctrl+y 在光标处粘贴剪切的内容
+Ctrl+r 查找历史命令【输入关键字，就能调出以前执行过的命令】
+Ctrl+t 调换光标所在处与其之前字符位置，并把光标移到下个字符
+Ctrl+x+u 撤销操作
+
+Ctrl+z 转入后台运行【用户退出时，停止。请参阅曾写blog：linux ctrl+Z的作用  】
