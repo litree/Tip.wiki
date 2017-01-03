@@ -34,3 +34,15 @@ http://database.51cto.com/art/201404/435674.htm
 
 ### centos7 配置nginx npm包安装
 http://jingyan.baidu.com/article/aa6a2c14dc36640d4d19c47e.html
+
+
+### mysql创建用户，配置权限等
+1. 创建用户
+```create user ly identified by '123456';
+2. 授予权限
+```GRANT privileges ON databasename.tablename TO 'username'@'host'```   
+privileges - 用户的操作权限,如SELECT , INSERT , UPDATE 等.如果要授予所的权限则使用 ALL   
+用以上命令授权的用户不能给其它用户授权,如果想让该用户可以授权,用以下命令:
+```GRANT privileges ON databasename.tablename TO 'username'@'host' WITH GRANT OPTION;
+flush privileges;```
+http://www.111cn.net/database/mysql/46288.htm
