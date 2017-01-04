@@ -1,7 +1,7 @@
 ### flask 构建restful api
 ```
 from flask import Flask
-from flask.ext import restful
+import flask_restful as restful
 
 app = Flask(__name__)
 api = restful.Api(app)
