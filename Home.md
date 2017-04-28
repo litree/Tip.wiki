@@ -15,6 +15,9 @@ Welcome to the Tip wiki!
 5. 主节点bin/hadoop namenode -format格式化
 6. 主节点bin/start-dfs.sh 启动hdfs
 
+# hdfs namenode 内存管理   
+http://blog.csdn.net/guohecang/article/details/52356748#t3
+
 ### useradd命令详解http://blog.csdn.net/davil_dev/article/details/6942128
 
 ### ssh免密码登录简便方法
