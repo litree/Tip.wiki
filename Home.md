@@ -28,6 +28,10 @@ http://blog.csdn.net/zzu09huixu/article/details/36416007
 2. conf/spark-env.sh
 http://database.51cto.com/art/201404/435674.htm
 
+### spark 调优   
+包括 代码层、资源层、数据倾斜、shuffle等
+http://blog.csdn.net/u012102306/article/details/51556450
+
 ### redis安装
 1. 解压安装包
 2. cd redis-...
