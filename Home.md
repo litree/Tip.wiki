@@ -32,6 +32,9 @@ http://database.51cto.com/art/201404/435674.htm
 包括 代码层、资源层、数据倾斜、shuffle等
 http://blog.csdn.net/u012102306/article/details/51556450
 
+### dremel 原理
+http://www.360doc.com/content/12/0824/15/11586_232093513.shtml
+
 ### redis安装
 1. 解压安装包
 2. cd redis-...
