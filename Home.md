@@ -17,6 +17,8 @@ Welcome to the Tip wiki!
 
 # hdfs namenode 内存管理   
 http://blog.csdn.net/guohecang/article/details/52356748#t3
+# hdfs 合并fsimage和edits  
+http://blog.csdn.net/yanshu2012/article/details/54669751
 
 ### useradd命令详解http://blog.csdn.net/davil_dev/article/details/6942128
 
