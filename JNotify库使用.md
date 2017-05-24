@@ -34,3 +34,12 @@ public void produce(String path, boolean watchSubtree) throws JNotifyException {
 
     }
 ```
+
+maven使用
+```
+<dependency>
+            <groupId>net.contentobjects.jnotify</groupId>
+            <artifactId>jnotify</artifactId>
+            <version>0.94</version>
+        </dependency>
+```
